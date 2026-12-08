@@ -15,14 +15,6 @@
 <br>
 
 
-## G I T H U B - S T A T S
-
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=danielhw99&show_icons=true)
-
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=danielhw99&layout=compact)
-
-<br><br>
-
 
 
 ## S K I L L S
