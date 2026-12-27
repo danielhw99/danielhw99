@@ -1,101 +1,74 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=350&section=header&text=Dani's%20Reposiotry&fontSize=30)
+<div align="center">
 
+# 이형욱 | HYUNG WOOK LEE
 
-## 기본에 충실한 개발자입니다.
+**Junior Backend Developer**
 
-<br>
-<br>
+Java · Spring Boot · SQL · REST API
 
-## P R O F I L E
-* Name: 이형욱 | LEE HYUNG WOOK
-* Email: danielhw99@gmail.com
-* Resume: [이력서 링크](https://dull-revolve-bfe.notion.site/30ff80e55e70807286bcf78af634e399?source=copy_link)
+기본에 충실하게, 사용자의 문제를 해결하는 서비스를 만듭니다.
 
+[![Resume](https://img.shields.io/badge/Resume-24292F?style=flat-square&logo=notion&logoColor=white)](https://dull-revolve-bfe.notion.site/30ff80e55e70807286bcf78af634e399?source=copy_link)
+[![Velog](https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@danielhw99)
+[![Email](https://img.shields.io/badge/Email-64748B?style=flat-square&logo=gmail&logoColor=white)](mailto:danielhw99@gmail.com)
 
-<br>
+</div>
 
+## About me
 
+Java와 Spring Boot를 중심으로 백엔드 API를 설계하고, 데이터의 정합성과 유지보수성을 고민합니다. 팀 프로젝트에서는 API 설계와 서비스 간 연동을 경험했고, 개인 프로젝트에서는 실제 서비스 운영까지 경험하고 있습니다.
 
+## Featured projects
 
-## S K I L L S
+### 01. FreeBridge · 프리랜서 매칭 및 CRM
+**Team project · Backend · AI-assisted development** | 2026.01 – 2026.03
 
-<br>
+- 마이페이지 및 CRM API 설계·구현, 프론트엔드 연동 (AI 활용)
+- JPQL, Projection, Pageable 기반 조회 로직 구현 및 Redis 캐시 적용
+- 예외·데이터 누락 상황에 대한 테스트 작성, PR 기반 협업
 
-**Backend**
+`Java` `Spring Boot` `JPA` `MySQL` `Redis`  ·  [Repository ↗](https://github.com/20250918-beyond-SW-Camp-21th/beyond-SW-21th-Final-4team-BE)
 
-- **Java** : REST API, DTO/Service 계층 구현, 예외 처리 및 테스트 코드 작성 경험
-- **Spring Boot** : 도메인별 API 설계 및 JPA 연동 경험
-- **JPA** : 엔티티 매핑, 조회 로직 구현, 도메인 중심 구조 경험, JPQL 커스텀 설계 경험
-- **Redis** : 프로젝트 내에서 정보, 평가 요약, 상태 데이터의 조회 API 구현
+### 02. MoneySheet · 월별 예산 관리 서비스
+**Personal project · Live service · AI-assisted development** | 2026.10 – Present
 
-<br>
+- 고정지출과 가용 예산을 구분하는 가계부 서비스의 요구사항 및 정책 설계
+- AI 도구(Codex)를 활용한 서비스 구현 및 운영
+- Ubuntu, Docker Compose, GitHub Actions 기반 배포 환경 운영 경험
 
-**Collaboration / Tools**
+`Spring Boot` `MySQL` `React` `Docker` `CI/CD`  ·  [Live service ↗](https://moneysheet.site/) · [Backend](https://github.com/danielhw99/moneysheet) · [Frontend](https://github.com/danielhw99/moneysheet_FE)
 
-- **GitHub**: 브랜치 기반 협업, PR 리뷰 및 머지 경험
-- **Jira**: 이슈 단위 작업 관리 및 일정 공유 경험
-- **Swagger**: API 테스트 및 명세 기반 협업 경험
+### 03. Chagok · MSA 기반 주차 예약 플랫폼
+**Team project · Backend** | 2025.11 – 2025.12
 
-<br>
+- reservation-service 도메인 설계 및 예약 생성·조회·시작·종료 API 구현
+- 예약 시간 중복 검증, JPA 트랜잭션 및 서비스 간 OpenFeign 연동
 
-***주력 기술 및 경험***
+`Java` `Spring Boot` `JPA` `OpenFeign` `MySQL`  ·  [Repository ↗](https://github.com/20250918-beyond-SW-Camp-21th/beyond-SW-21th-second-1team)
 
-- Java, Spring Boot, JPA, GIthub, Jira, Swagger
+## Tech stack
 
-***프로젝트 적용 경험***
+| Area | Technologies |
+| :--- | :--- |
+| Backend | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) `JPA` `REST API` |
+| Data | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) `MariaDB` `SQL` |
+| DevOps | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) `GitHub Actions` `Jenkins` |
+| Collaboration | `Git` `GitHub` `Jira` `Swagger` |
 
-- Redis, Vue 3, TypeScript, Docker, AWS
+## Education & certification
 
-<br>
+- **한양대학교** · 컴퓨터소프트웨어학부 (2025.08 졸업)
+- **한화시스템 BEYOND SW Camp 21기** · 960시간 (2025.09 – 2026.03)
+- **정보처리기사** · 한국산업인력공단 (2026.12)
 
-> Java와 Spring Boot를 중심으로 백엔드 API를 설계·구현해왔으며, MySQL/MariaDB 기반 데이터 모델링과 JPA 활용 경험이 있습니다.
-
-
-<br><br>
-
-
-## P R O J E C T
-
-<br>
-
-### FreeBridge 프리랜서와 고용주 매칭 서비스
-
-#### 프로젝트 정보
-
-* 인원 : 5명
-* 주제: 고객관리(CRM)
-* 기간: 2025.01 ~ 2025.03
-* 링크: https://github.com/20250918-beyond-SW-Camp-21th/beyond-SW-21th-Final-4team-BE
-* 담당: 사용자 생애주기 관리 및 CRM, 마이페이지 기능 중심의 백엔드 설계·구현 및 프론트엔드 연동
-
+<details>
+<summary><b>Additional project · Compiler Optimization Automation</b></summary>
 <br>
 
-### Compiler Optimization Automation Using LLVM and CompilerGym
+LLVM 및 CompilerGym 기반 컴파일러 최적화 자동화 캡스톤 프로젝트 (2024.03 – 2024.12). 실행 환경 구성, 최적화 탐색 실험 및 결과 분석을 수행했습니다.
 
-#### 프로젝트 정보
+</details>
 
-* 인원 : 2명
-* 주제: LLVM과 CompilerGym을 활용한 C 프로그램 컴파일 최적화 자동화
-* 기간: 2024.03 ~ 2024.12
-* 형태: 캡스톤 졸업프로젝트
-* 담당: LLVM/CompilerGym 실행 환경 구성, 최적화 자동화 파이프라인 구현, 탐색 실험 및 결과 분석
+---
 
-<br>
-
-### Chagok - 주차 예약 플랫폼
-
-#### 프로젝트 정보
-
-인원 : 5명
-주제: MSA 기반 주차 예약 플랫폼
-기간: 2025.11 ~ 2025.12
-형태: 백엔드 전용 프로젝트
-링크: https://github.com/20250918-beyond-SW-Camp-21th/beyond-SW-21th-second-1team
-담당: reservation-service 도메인 설계 및 서비스 간 연동 구조 구현
-
-<br><br>
-
-## W R I T I N G
-
-* 📘 Blog: [https://velog.io/@danielhw99](https://velog.io/@danielhw99)
-
+<sub>More about my work → <a href="https://dull-revolve-bfe.notion.site/30ff80e55e70807286bcf78af634e399?source=copy_link">Resume & Portfolio</a> · <a href="https://velog.io/@danielhw99">Engineering notes</a></sub>
