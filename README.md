@@ -16,25 +16,27 @@ Java · Spring Boot · SQL · REST API
 
 ## About me
 
-Java와 Spring Boot를 중심으로 백엔드 API를 설계하고, 데이터의 정합성과 유지보수성을 고민합니다. 팀 프로젝트에서는 API 설계와 서비스 간 연동을 경험했고, 개인 프로젝트에서는 실제 서비스 운영까지 경험하고 있습니다.
+Java와 Spring Boot를 중심으로 백엔드 API를 설계하고, 데이터의 정합성과 유지보수성을 고민합니다. 팀 프로젝트에서는 API 설계와 서비스 간 연동을 경험했고, 개인 프로젝트에서는 실제 서비스 운영까지 경험하고 있습니다. AI를 적극 활용하되 코드의 동작을 이해하고 결과를 검증하며, 코드 품질에 책임을 지고자 합니다.
 
 ## Featured projects
 
 ### 01. MoneySheet · 월별 예산 관리 서비스
 **Personal project · Live service · AI-assisted development** | 2026.10 – Present
 
-- 고정지출과 가용 예산을 구분하는 가계부 서비스의 요구사항 및 정책 설계
-- AI 도구(Codex)를 활용한 서비스 구현 및 운영
-- Ubuntu, Docker Compose, GitHub Actions 기반 배포 환경 운영 경험
+- 고정지출과 가용 예산을 구분하는 월별 예산·지출 관리 정책 설계, AI 활용 구현·운영
+- Idempotency-Key와 DB 트랜잭션으로 동일 요청 재시도 시 중복 저장 방지 (격리 MySQL 검증: 2건 → 1건, 동일 ID 반환)
+- 월 예산 지급 합계 GROUP BY 일괄 조회 (고정비 15항목: 쿼리 15회 → 1회, 개발 DB 조회 구간 3회 평균 583ms → 24ms, 95.9% 감소)
+- Ubuntu, Caddy, Docker Compose 및 GitHub Actions·GHCR 기반 배포, 단위·통합·회귀 테스트와 모니터링
 
-`Spring Boot` `MySQL` `React` `Docker` `CI/CD`  ·  [Live service ↗](https://moneysheet.site/) · [Backend](https://github.com/danielhw99/moneysheet) · [Frontend](https://github.com/danielhw99/moneysheet_FE)
+`Spring Boot` `MySQL` `React` `TypeScript` `PWA` `Caddy` `Docker` `CI/CD`  ·  [Live service ↗](https://moneysheet.site/) · [Backend](https://github.com/danielhw99/moneysheet) · [Frontend](https://github.com/danielhw99/moneysheet_FE)
 
 ### 02. FreeBridge · 프리랜서 매칭 및 CRM
 **Team project · Backend · AI-assisted development** | 2026.01 – 2026.03
 
-- 마이페이지 및 CRM API 설계·구현, 프론트엔드 연동 (AI 활용)
-- JPQL, Projection, Pageable 기반 조회 로직 구현 및 Redis 캐시 적용
-- 예외·데이터 누락 상황에 대한 테스트 작성, PR 기반 협업
+- 프리랜서·고용주 마이페이지 및 CRM API 설계·구현, 프론트엔드 연동 (AI 활용)
+- 도메인 조회 인터페이스로 사용자 정보·리뷰 평점·프로젝트 통계를 통합해 CRM 알림 조건 판단
+- JPQL·Projection 기반 조회, paymentId로 결제 검증을 요청하고 그 결과에 따라 구독 등급 업그레이드 처리
+- 예외 처리와 단위 테스트 작성, PR 기반 협업
 
 `Java` `Spring Boot` `JPA` `MySQL` `Redis`  ·  [Repository ↗](https://github.com/20250918-beyond-SW-Camp-21th/beyond-SW-21th-Final-4team-BE)
 
@@ -42,7 +44,8 @@ Java와 Spring Boot를 중심으로 백엔드 API를 설계하고, 데이터의 
 **Team project · Backend** | 2025.11 – 2025.12
 
 - reservation-service 도메인 설계 및 예약 생성·조회·시작·종료 API 구현
-- 예약 시간 중복 검증, JPA 트랜잭션 및 서비스 간 OpenFeign 연동
+- 주차장 정보 조회·기본 이용 시간 설정, 예약 시간 중복 검증 및 JPA 트랜잭션
+- Spring Cloud OpenFeign을 통한 주차장·결제·리뷰 서비스 연동
 
 `Java` `Spring Boot` `JPA` `OpenFeign` `MySQL`  ·  [Repository ↗](https://github.com/20250918-beyond-SW-Camp-21th/beyond-SW-21th-second-1team)
 
