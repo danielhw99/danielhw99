@@ -20,16 +20,7 @@ Java와 Spring Boot를 중심으로 백엔드 API를 설계하고, 데이터의 
 
 ## Featured projects
 
-### 01. FreeBridge · 프리랜서 매칭 및 CRM
-**Team project · Backend · AI-assisted development** | 2026.01 – 2026.03
-
-- 마이페이지 및 CRM API 설계·구현, 프론트엔드 연동 (AI 활용)
-- JPQL, Projection, Pageable 기반 조회 로직 구현 및 Redis 캐시 적용
-- 예외·데이터 누락 상황에 대한 테스트 작성, PR 기반 협업
-
-`Java` `Spring Boot` `JPA` `MySQL` `Redis`  ·  [Repository ↗](https://github.com/20250918-beyond-SW-Camp-21th/beyond-SW-21th-Final-4team-BE)
-
-### 02. MoneySheet · 월별 예산 관리 서비스
+### 01. MoneySheet · 월별 예산 관리 서비스
 **Personal project · Live service · AI-assisted development** | 2026.10 – Present
 
 - 고정지출과 가용 예산을 구분하는 가계부 서비스의 요구사항 및 정책 설계
@@ -37,6 +28,15 @@ Java와 Spring Boot를 중심으로 백엔드 API를 설계하고, 데이터의 
 - Ubuntu, Docker Compose, GitHub Actions 기반 배포 환경 운영 경험
 
 `Spring Boot` `MySQL` `React` `Docker` `CI/CD`  ·  [Live service ↗](https://moneysheet.site/) · [Backend](https://github.com/danielhw99/moneysheet) · [Frontend](https://github.com/danielhw99/moneysheet_FE)
+
+### 02. FreeBridge · 프리랜서 매칭 및 CRM
+**Team project · Backend · AI-assisted development** | 2026.01 – 2026.03
+
+- 마이페이지 및 CRM API 설계·구현, 프론트엔드 연동 (AI 활용)
+- JPQL, Projection, Pageable 기반 조회 로직 구현 및 Redis 캐시 적용
+- 예외·데이터 누락 상황에 대한 테스트 작성, PR 기반 협업
+
+`Java` `Spring Boot` `JPA` `MySQL` `Redis`  ·  [Repository ↗](https://github.com/20250918-beyond-SW-Camp-21th/beyond-SW-21th-Final-4team-BE)
 
 ### 03. Chagok · MSA 기반 주차 예약 플랫폼
 **Team project · Backend** | 2025.11 – 2025.12
