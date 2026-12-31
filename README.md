@@ -6,7 +6,7 @@
 
 Java · Spring Boot · SQL · REST API
 
-기본에 충실하게, 사용자의 문제를 해결하는 서비스를 만듭니다.
+안녕하세요. 사용자의 불편함을 개선하고 시스템 고도화에 기여하는 백엔드 개발자 이형욱입니다.
 
 [![Resume](https://img.shields.io/badge/Resume-24292F?style=flat-square&logo=notion&logoColor=white)](https://dull-revolve-bfe.notion.site/30ff80e55e70807286bcf78af634e399?source=copy_link)
 [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@danielhw99)
